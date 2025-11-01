@@ -29,4 +29,17 @@ package com.sibsutis.devices;
     public String getDeviceType() {
         return "Phone";
     }
+
+    public boolean  equals(Phone instance) {
+        if (this.getId() != instance.getId() &&
+        !this.getIp().equals(instance.getIp()) &&
+        this.getPrice() != instance.getPrice())
+        {
+            return  false;
+        }
+    }
+
+    public int hashcode() {
+        return this.getId()+this.getIp().hashCode()*31+this.getPrice();
+    }
  }

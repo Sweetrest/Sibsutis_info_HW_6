@@ -29,4 +29,17 @@ package com.sibsutis.devices;
     public String getDeviceType() {
         return "Personal Computer";
     }
+
+    public boolean  equals(PC instance) {
+        if (
+        this.getId() == instance.getId() &&
+        this.getIp().equals(instance.getIp()) &&
+        this.getPrice() == instance.getPrice())
+        {
+            return  true;
+        }
+        else{
+            return false;
+        }
+    }
  }
